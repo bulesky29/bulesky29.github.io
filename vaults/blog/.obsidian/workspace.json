@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "archives/00-日语/日语相关文章导航栏.md",
+                "file": "archives/00-日语/00-语法文章/动词变形表.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "日语相关文章导航栏"
+              "title": "动词变形表"
             }
           }
         ],
@@ -200,8 +200,8 @@
   },
   "active": "d7eb4598af66e77d",
   "lastOpenFiles": [
-    "archives/00-日语/00-语法文章/动词变形表.md",
     "archives/00-日语/日语相关文章导航栏.md",
+    "archives/00-日语/00-语法文章/动词变形表.md",
     "archives/00-日语/00-语法文章/敬语相关.md",
     "_index.md",
     "archives/_index.md",
