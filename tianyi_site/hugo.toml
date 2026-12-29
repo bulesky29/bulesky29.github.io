@@ -1,4 +1,4 @@
-baseURL = 'https://bulesky29.com/'
+baseURL = 'https://bulesky29.github.io/'
 languageCode = 'en-us'
 title = 'Bulesky29のblog'
 theme = ["github.com/D-Sketon/hugo-theme-reimu"]
