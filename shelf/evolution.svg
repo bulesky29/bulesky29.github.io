@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 308">
+  <defs>
+    <path id="leaf" d="M0 0Q-7-49 40-66Q40-17 0 0"/>
+    <g id="sprig">
+      <path d="M0 0Q-4-104 36-170" fill="none" stroke="currentColor" stroke-width="3"/>
+      <g fill="currentColor">
+        <use href="#leaf" transform="translate(0 -21) rotate(28)"/>
+        <use href="#leaf" transform="translate(3 -56) scale(-.95 .95) rotate(7)"/>
+        <use href="#leaf" transform="translate(7 -87) rotate(38) scale(.8)"/>
+        <use href="#leaf" transform="translate(15 -114) scale(-.74 .74) rotate(-8)"/>
+        <use href="#leaf" transform="translate(23 -143) scale(.74) rotate(5)"/>
+      </g>
+    </g>
+  </defs>
+  <circle cx="204" cy="149" r="128" fill="#e6ba61"/>
+  <path d="M0 227 132 115 217 203 305 113 400 211V308H0Z" fill="#87a481"/>
+  <path d="M0 183Q158 261 232 199T400 154V308H0Z" fill="#526e5d"/>
+  <g stroke="#fae2a1" stroke-width="4" fill="none"><path d="M223 183l-8 42 16 7m9-54 2 45 14 9"/></g>
+  <path d="M-5 282Q191 199 405 235L405 258Q201 225-5 302Z" fill="#233f37"/>
+  <path d="M52 189q96-1 141-105c40-88 143-42 122 8-25 55-17 114-114 111-31-2-61-17-78-24l-61 22Z" fill="#fbdf9e"/>
+  <path d="M273 48c31-12 46 16 45 40l-29 42-44-32-75 26q22-85 103-76" fill="#163a39"/>
+  <path d="M312 63 355 92 309 86Z" fill="#d8823d"/>
+  <path d="M354 92 306 98 309 86Z" fill="#935031"/>
+  <circle cx="287" cy="72" r="10" fill="#fff1c6"/><circle cx="289" cy="72" r="6" fill="#152c2c"/>
+  <path d="M34 237Q91 182 149 127C195 81 264 94 265 154Q225 191 174 190L128 194Z" fill="#346664"/>
+  <path d="M46 229 186 128q39-27 71 9L130 194Z" fill="#194846"/>
+  <path d="M92 206 215 131M127 192l102-53m-70 48 82-40" stroke="#88aa88" stroke-width="3"/>
+  <use href="#sprig" transform="translate(97 302) rotate(-36) scale(.85)" color="#93ac72"/>
+  <use href="#sprig" transform="translate(302 346) rotate(13)" color="#162f29"/>
+  <use href="#sprig" transform="translate(275 348) rotate(-49) scale(.55)" color="#d7ba6e"/>
+  <path d="M48 45q21-4 30 13 2-19 24-24" stroke="#ebd694" fill="none" stroke-width="3"/>
+</svg>

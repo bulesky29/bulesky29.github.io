@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 444" fill="none">
+<defs>
+  <pattern id="slash" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path d="M0 0v6" stroke="#fbdb99" stroke-opacity=".4" stroke-width="2"/></pattern>
+  <pattern id="dot" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#271e3d" opacity=".28"/></pattern>
+  <linearGradient id="beam" x2=".1" y2="1"><stop stop-color="#ffe3a4" stop-opacity="0"/><stop offset=".13" stop-color="#ffe3a4" stop-opacity=".55"/><stop offset="1" stop-color="#ffd77a" stop-opacity=".02"/></linearGradient>
+  <path id="spark" d="M0-19 3-4 15 0 3 4 0 19-3 4-15 0-3-4Z"/>
+  <path id="smile" d="M109 101Q204 145 315 99c-3 62-5 118-34 167q-17 31-61 52-11 6-26-5-49-34-68-89-15-42-17-123Z"/>
+  <path id="frown" d="M328 74q114 46 207-2-1 92-16 143-15 50-75 94-11 9-27 0-65-42-78-116-9-52-11-119Z"/>
+</defs>
+<circle cx="326" cy="214" r="172" fill="#423b63"/>
+<circle cx="326" cy="214" r="186" stroke="#b09472" stroke-opacity=".52" stroke-dasharray="2 6"/>
+<path d="M124-25 30 389l322 4L190-25Z" fill="url(#beam)" opacity=".7"/>
+<path d="M470-25 269 392h323L533-25Z" fill="url(#beam)" opacity=".6"/>
+<ellipse cx="309" cy="387" rx="276" ry="26" fill="#16142e"/>
+<ellipse cx="309" cy="378" rx="245" ry="21" stroke="#d9b170" stroke-width="1.4"/>
+<path d="M19 387h576M100 409h416m-344 13h285" stroke="#9e7d76"/>
+<path d="m315 317-40 66h80l-40-66" fill="#e3ae51"/><path d="m315 317 5 66h35z" fill="#ab522d"/>
+<g transform="rotate(-6 311 321)">
+<rect x="72" y="316" width="481" height="11" rx="2" fill="#ce7355"/><rect x="72" y="314" width="481" height="5" rx="2" fill="#ffe1a1"/>
+</g>
+<g transform="translate(-14 3) rotate(-13 211 208)">
+<use href="#smile" x="10" y="9" fill="#17132e"/><use href="#smile" fill="#fff0ca"/>
+<path d="M109 101q48 53 47 108-3 54 50 110c-61-35-91-86-97-218Z" fill="#e2a45d"/>
+<path d="M109 101q48 53 47 108-3 54 50 110c-61-35-91-86-97-218Z" fill="url(#dot)"/>
+<path d="M215 124q12 43 29 99l-27 8-8-14Z" fill="#d16d49"/>
+<path d="M245 221q-18 20-37-4l8 16z" fill="#36213b"/>
+<path d="M142 165q16-30 57-15-30-4-57 15Zm93-13q28-24 61-3-35-7-61 3Z" fill="#231f3a"/>
+<path d="M149 196q26-39 55-15-32 0-55 15Zm87-16q31-25 53 9-26-12-53-9Z" fill="#261e37"/>
+<ellipse cx="168" cy="216" rx="18" ry="13" fill="#f27856"/><ellipse cx="276" cy="216" rx="17" ry="12" fill="#f27856"/>
+<path d="M169 238q50 24 110-1-24 49-60 47-27-1-50-46Z" fill="#251d39"/>
+<path d="M200 279q18-22 45-5-22 18-45 5Z" fill="#ee6043"/>
+<path d="m176 246 17 11 31 2 34-7 12-10q-47 18-94 4Z" fill="#fff9e7"/>
+</g>
+<g transform="translate(4 -13) rotate(13 430 184)">
+<use href="#frown" x="11" y="9" fill="#211528"/><use href="#frown" fill="#f26c4f"/>
+<path d="M535 72q-51 68-45 123 11 41-57 119 68-43 86-99 15-51 16-143Z" fill="#b33c3e"/>
+<path d="M535 72q-51 68-45 123 11 41-57 119 68-43 86-99 15-51 16-143Z" fill="url(#dot)"/>
+<path d="m429 117-37 93 33 4Z" fill="#ffbb6f"/><path d="m392 210 33 4 9-8-10 15Z" fill="#692a3b"/>
+<path d="M351 153q42-3 65-26-1 24-65 26Zm91-26q24 19 63 16-27 17-63-16Z" fill="#301c35"/>
+<path d="M353 174q24 12 55-14-5 32-55 14Zm91-12q22 15 53 11-36 21-53-11Z" fill="#241c36"/>
+<path d="M372 189q-4 19-9 24-10 12 1 15 16 2 8-39Z" fill="#ffebbf"/>
+<path d="M382 263q35-58 82 0-42-19-82 0Z" fill="#2d1f37"/>
+<path d="M405 270q14-8 30-1" stroke="#fcac73" stroke-width="3"/>
+</g>
+<g fill="#ffd68e">
+<use href="#spark" x="317" y="54"/><use href="#spark" x="110" y="256"/><use href="#spark" x="542" y="239"/>
+<use href="#spark" x="854" y="118" transform="scale(.65)"/><use href="#spark" x="428" y="411" transform="scale(.75)"/>
+<circle cx="274" cy="67" r="3"/><circle cx="67" cy="200" r="3"/><circle cx="353" cy="83" r="2"/><circle cx="574" cy="177" r="4"/>
+</g>
+<path d="m41 121 44 35-56-16zm7 53 38 4-36 6zm520-53 35-36 6 14zm2 21 36-14 2 9z" fill="#ed8260"/>
+<circle cx="310" cy="321" r="7" fill="#251e3a" stroke="#ffdc94" stroke-width="3"/>
+<path d="M25 379q48-17 107-15l93 5-91 3zM584 388l-91-15-86 7 52 9Z" fill="url(#slash)"/>
+</svg>

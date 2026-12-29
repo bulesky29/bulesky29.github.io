@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 308">
+  <defs>
+    <g id="chord" transform="rotate(-12)">
+      <ellipse cx="0" cy="0" rx="18" ry="11.5"/>
+      <ellipse cx="0" cy="-35" rx="18" ry="11.5"/>
+      <ellipse cx="0" cy="-70" rx="18" ry="11.5"/>
+      <path d="M14 0v-136h4V0z"/>
+    </g>
+    <path id="arc" d="M-28 134Q86 32 190 108T442 71"/>
+  </defs>
+  <circle cx="262" cy="122" r="104" fill="#e8ae61"/>
+  <circle cx="262" cy="122" r="96" stroke="#ffda8c" fill="none"/>
+  <path d="M0 237A125 125 0 0 1 250 237V308H0" fill="#70a590"/>
+  <path d="M0 279A95 95 0 0 1 190 279V308H0" fill="#397268"/>
+  <path d="M159 308v-53a125 125 0 0 1 250 0v53" fill="#0e3538"/>
+  <path d="M200 308v-44a92 92 0 0 1 184 0v44" fill="#449286"/>
+  <path d="M244 308v-40a57 57 0 0 1 114 0v40" fill="#0f4440"/>
+  <g fill="none" stroke="#fee9bd" stroke-width="1.7">
+    <use href="#arc"/><use href="#arc" y="17"/><use href="#arc" y="34"/><use href="#arc" y="51"/><use href="#arc" y="68"/>
+  </g>
+  <use href="#chord" transform="translate(100 150) rotate(12)" fill="#fff0c8"/>
+  <use href="#chord" transform="translate(211 199) rotate(12)" fill="#143f39"/>
+  <use href="#chord" transform="translate(315 194) rotate(12)" fill="#fff1d2"/>
+  <path d="M22 278h127m-100-18h101M32 242h54m151 46h125m-119-17h86m-62-17h87" fill="none" stroke="#edb666" stroke-width="5"/>
+</svg>

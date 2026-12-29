@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 308">
+  <defs>
+    <g id="ring" fill="none" stroke="#8787b8" stroke-width="1">
+      <circle r="174"/><circle r="167"/><circle r="160"/><circle r="153"/><circle r="146"/>
+      <circle r="139"/><circle r="132"/><circle r="125"/><circle r="118"/><circle r="111"/>
+      <circle r="104"/><circle r="97"/><circle r="90"/><circle r="83"/><circle r="76"/>
+    </g>
+    <path id="star" d="M0-19Q0 0 15 0 0 0 0 19 0 0-15 0 0 0 0-19"/>
+  </defs>
+  <g transform="translate(177 217)">
+    <circle r="183" fill="#25274c"/>
+    <path d="M0 0-136-120A181 181 0 0 1-68-168ZM0 0 175 49A182 182 0 0 1 128 129Z" fill="#444873"/>
+    <use href="#ring" opacity=".73"/>
+    <circle r="67" fill="#e8a077"/>
+    <circle r="57" fill="none" stroke="#ffe0a3"/>
+    <circle r="15" fill="#ffdd9d"/><circle r="6" fill="#25274c"/>
+    <path fill="#25274c" d="M-29-20Q0-48 29-20 2-32-29-20"/>
+    <path d="M-22 30h44M-15 37h30" fill="none" stroke="#25274c" stroke-width="3"/>
+  </g>
+  <path d="M328 52 300 137 271 168" fill="none" stroke="#efce9d" stroke-width="10"/>
+  <path d="M325 52 296 137 271 168" fill="none" stroke="#ffebb8" stroke-width="3"/>
+  <circle cx="328" cy="52" r="27" fill="#edaa7b"/><circle cx="328" cy="52" r="15" fill="#343462"/>
+  <path d="m280 148 15 14-34 38-16-15z" fill="#f5b988"/>
+  <g fill="#fff2c9"><use href="#star" x="52" y="54"/><use href="#star" x="218" y="21"/><use href="#star" x="373" y="152"/></g>
+  <path d="M0 304Q65 263 148 287T300 278L400 235V308H0" fill="#7474a6"/>
+</svg>

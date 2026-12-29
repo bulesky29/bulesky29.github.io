@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 308">
+  <defs>
+    <path id="line" d="M-30 112C68 315 182 36 280 89S370 202 445 157"/>
+    <g id="dot" fill="#ffe9b8"><ellipse rx="13" ry="8" transform="rotate(-26)"/><path d="M10 0v-56h3V0z"/></g>
+  </defs>
+  <circle cx="133" cy="133" r="95" fill="#ecae5e"/>
+  <circle cx="133" cy="133" r="83" stroke="#f4c985" stroke-width="1.1" fill="none"/>
+  <path fill="#bc6a3e" d="M0 213Q97 247 217 133T422 107V308H0"/>
+  <path fill="#522f2d" d="M0 282Q167 152 288 234T425 191V308H0"/>
+  <path fill="#dd8b59" d="M0 221Q87 314 209 264T420 237V308H0"/>
+  <g fill="none" stroke="#ffdda4" stroke-width="1.7">
+    <use href="#line"/><use href="#line" y="13"/><use href="#line" y="26"/><use href="#line" y="39"/><use href="#line" y="52"/>
+  </g>
+  <g fill="#592e24" transform="translate(30 12)">
+    <path d="M86 108 28 58q38 4 78 30 15-22 55-40l-43 53 18 9-22-1-42 28z"/>
+    <path d="M78 101 61 96l21 13 12-3"/>
+  </g>
+  <path fill="#ffefc7" d="m228 37 23 6q10-15 31-24l-22 26 9 4-11-1-26 15 13-16z"/>
+  <use href="#dot" x="67" y="213"/><use href="#dot" x="124" y="173"/><use href="#dot" x="192" y="129"/>
+  <use href="#dot" x="260" y="98"/><use href="#dot" x="332" y="155"/>
+  <circle cx="345" cy="40" r="4" fill="#ffa"/>
+</svg>
