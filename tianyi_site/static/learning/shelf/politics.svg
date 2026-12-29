@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 308">
+  <defs>
+    <g id="column">
+      <path d="M0 0H53V9H0ZM4 12H49V20H4ZM9 23H44L47 164H6ZM3 167H50V175H3ZM0 178H53V187H0Z" fill="#f4d4a2"/>
+      <path d="M20 23H25L24 164H18ZM32 23H44L47 164H31ZM29 0H53V9H29ZM29 12H49V20H29ZM29 167H50V175H29ZM29 178H53V187H29Z" fill="#d38455"/>
+    </g>
+  </defs>
+  <circle cx="115" cy="117" r="90" fill="#f3ac50"/>
+  <path fill="#732f2c" d="M0 140 89 192 400 55V308H0Z"/>
+  <path fill="#432d33" d="M92 100H400V290H92Z"/>
+  <path fill="#f4d4a2" d="M55 81 309 4 400 32V89H55Z"/>
+  <path fill="#d38455" d="M309 4 400 32V89H309Z"/>
+  <path fill="#a4402e" d="M122 71 309 15 400 44V71Z"/>
+  <path fill="#732f2c" d="M309 15 400 44V71H309Z"/>
+  <path d="M67 94H400V105H67Z" fill="#f4d4a2"/>
+  <g transform="translate(79 110)">
+    <use href="#column"/><use href="#column" x="71"/><use href="#column" x="142"/>
+    <use href="#column" x="213"/><use href="#column" x="284"/>
+  </g>
+  <path fill="#51292a" d="M0 221 400 301V308H0Z"/>
+  <path fill="#edb970" d="M0 222H42V239H88V256H134V273H180V290H226V308H0Z"/>
+  <path fill="#a4402e" d="M0 227H42V239H0ZM0 244H88V256H0ZM0 261H134V273H0ZM0 278H180V290H0ZM0 295H226V308H0Z"/>
+  <path fill="#f4d4a2" d="M226 302H400V308H226Z"/>
+</svg>

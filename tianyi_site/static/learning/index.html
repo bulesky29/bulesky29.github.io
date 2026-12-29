@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>我的书架 · Interactive Learning</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="shelf/style.css">
+  <script src="shelf/shelf.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg width="34" height="30" viewBox="0 0 34 30" fill="#995139" aria-hidden="true">
+        <path d="M1 6q7-1 14 4v18Q9 24 1 24zM33 6q-7-1-14 4v18q6-4 14-4zM9 1q6 1 8 7-6-4-8-4zm16 0q-6 1-8 7 6-4 8-4z"/>
+      </svg>
+      Interactive Learning
+    </div>
+    <button id="help" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.7 2.48Q12 12.5 12 14m0 3v.1"/></svg>
+      阅读说明
+    </button>
+  </header>
+  <main>
+    <div class="heading">
+      <h1>我的书架</h1>
+      <label class="finder">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" id="find-book" aria-label="搜索书名或主题" placeholder="搜索书名或主题">
+      </label>
+      <div class="switch" role="group" aria-label="切换视图">
+        <button data-view="grid" title="封面视图" aria-label="封面视图" aria-pressed="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>
+        </button>
+        <button data-view="list" title="列表视图" aria-label="列表视图" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="books">
+      <a class="book music" href="books/music-theory/乐理漫游.html">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">音乐理论 <i>01</i></div>
+          <div class="title">乐理漫游</div>
+          <div class="en" lang="en">A Walk Through Music Theory</div>
+          <img src="shelf/music.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>乐理漫游</h2>
+          <p>敲出节拍，听辨音程，在键盘上搭建和弦。</p>
+          <div class="meta">20 章 <b>·</b> 109 节课 <b class="separator">·</b> <span>795 张精学卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+      <a class="book desire" href="books/evolution-of-desire/欲望的演化.html">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">演化心理学 <i>02</i></div>
+          <div class="title">欲望的演化</div>
+          <div class="en" lang="en">The Evolution of Desire</div>
+          <img src="shelf/desire.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>欲望的演化</h2>
+          <p>听微课，做情境题，探究人如何选择伴侣。</p>
+          <div class="meta">10 章 <b>·</b> 163 段音频 <b class="separator">·</b> <span>1,408 张精读卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+      <a class="book politics" href="books/politics/index.html">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">政治学 <i>03</i></div>
+          <div class="title">政治学</div>
+          <div class="en" lang="en">Who Gets What, When, How</div>
+          <img src="shelf/politics.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>政治学</h2>
+          <p>沿着权势图谱，追问谁得到什么、何时、如何得到。</p>
+          <div class="meta">10 章 <b>·</b> 153 节短课 <b class="separator">·</b> <span>2,405 张知识卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+      <a class="book thinking" href="books/thinking-fast-and-slow/index.html">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">认知心理学 <i>04</i></div>
+          <div class="title">思考，快与慢</div>
+          <div class="en" lang="en">Thinking, Fast and Slow</div>
+          <img src="shelf/thinking.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>思考，快与慢</h2>
+          <p>在做出判断之前，先记录你的直觉，再用数据检验它。</p>
+          <div class="meta">38 章 <b>·</b> 11 个实验 <b class="separator">·</b> <span>519 张精读卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+      <a class="book evolution" href="books/evolutionary-psychology/index.html">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">心理的新科学 · 第 4 版 <i>05</i></div>
+          <div class="title">进化心理学</div>
+          <div class="en" lang="en">Evolutionary Psychology</div>
+          <img src="shelf/evolution.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>进化心理学</h2>
+          <p>从生存、择偶到合作，辨别进化假设与支持它的证据。</p>
+          <div class="meta">13 章 <b>·</b> 6 个实验 <b class="separator">·</b> <span>600 张精读卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+      <a class="book defense" href="books/social-engineering/index.html">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">安全体系中的人性漏洞 <i>06</i></div>
+          <div class="title">社会工程</div>
+          <div class="en" lang="en">Social Engineering</div>
+          <img src="shelf/defense.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>社会工程</h2>
+          <p>从日常情境中识别风险，练习核验、拒绝与求助。</p>
+          <div class="meta">9 章 <b>·</b> 9 个实验 <b class="separator">·</b> <span>282 张精读卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+      <a class="book boasting" href="books/boasting/index.html">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">批判性阅读 <i>07</i></div>
+          <div class="title">男人的吹术</div>
+          <div class="en" lang="en">The Art of Boasting</div>
+          <img src="shelf/boasting.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>男人的吹术</h2>
+          <p>辨别夸张、幽默与失信，在阅读原书观点后写下自己的判断。</p>
+          <div class="meta">4 章 <b>·</b> 6 个实验 <b class="separator">·</b> <span>353 张精读卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+      <a class="book songwriting-harmony" href="books/songwriting-harmony/index.html" data-tags="音乐 作曲 编曲 歌曲 创作 Jimmy Kachulis Berklee">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">写歌 · 和声 <i>08</i></div>
+          <div class="title">和声工作坊</div>
+          <div class="en" lang="en">The Songwriter’s Workshop · Harmony</div>
+          <img src="shelf/songwriting-harmony.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>和声工作坊</h2>
+          <p>用同一条旋律试不同和弦，再把主歌、副歌与桥段拼成一首歌。</p>
+          <div class="meta">53 课 <b>·</b> 55 组试听 <b class="separator">·</b> <span>350 张精读卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+      <a class="book songwriting-melody" href="books/songwriting-melody/index.html" data-tags="音乐 作曲 编曲 歌曲 创作 Jimmy Kachulis Berklee">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">写歌 · 旋律 <i>09</i></div>
+          <div class="title">旋律工作坊</div>
+          <div class="en" lang="en">The Songwriter’s Workshop · Melody</div>
+          <img src="shelf/songwriting-melody.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>旋律工作坊</h2>
+          <p>在钢琴卷帘上填词、调整音高与时值，比较旋律和低音的方向。</p>
+          <div class="meta">50 课 <b>·</b> 52 组试听 <b class="separator">·</b> <span>303 张精读卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+      <a class="book listening" href="books/listening/index.html" data-tags="音乐 科普兰 Copland 欣赏 聆听 导读">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">音乐鉴赏 · Bookey 导读 <i>10</i></div>
+          <div class="title">如何听懂音乐</div>
+          <div class="en" lang="en">What to Listen for in Music</div>
+          <img src="shelf/listening.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>如何听懂音乐</h2>
+          <p>从节奏到曲式，分轨聆听，跟着时间图辨认主题何时回来。依据 Bookey 英文导读整理。</p>
+          <div class="meta">18 章 <b>·</b> 18 组试听 <b class="separator">·</b> <span>190 张精读卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+      <a class="book impro" href="books/impro/index.html" data-tags="即兴表演 Impro Improvisation and the Theatre Keith Johnstone 戏剧 社交模拟器 地位 说话 沟通 接话 叙事">
+        <div class="cover" aria-hidden="true">
+          <div class="edition">即兴表演 · Impro <i>11</i></div>
+          <div class="title">即兴剧场</div>
+          <div class="en" lang="en">Improvisation and the Theatre</div>
+          <img src="books/impro/cover.svg" alt="">
+        </div>
+        <div class="details">
+          <h2>即兴剧场</h2>
+          <p>排练会议、协商和朋友间的对话，换一句、换个语气，对照两条走向。</p>
+          <div class="meta">42 单元 <b>·</b> 15 场对话 <b class="separator">·</b> <span>566 张精读卡</span></div>
+          <div class="progress" hidden></div>
+        </div>
+        <span class="open" aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div id="no-books" hidden>
+      <p>没有匹配的书，换一个关键词试试。</p>
+      <button id="clear-filter">显示所有书籍</button>
+    </div>
+  </main>
+  <dialog aria-labelledby="guide">
+    <form method="dialog">
+      <button aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    </form>
+    <h2 id="guide">阅读说明</h2>
+    <h3>在线与离线阅读</h3>
+    <p>点封面进入课程，按 ⌘ K 或 Ctrl K 查找书名和主题。也可下载整个公开版，解压后双击 index.html。移动时请保留完整文件夹。</p>
+    <h3>原书定位</h3>
+    <p>公开版提供中文精读、实验、测验和学习索引。需要核对原书图表或文字时，请使用注明的版本和页码。《即兴剧场》支持从本机加载匹配版本的英文 EPUB，仅在当前页面有效。</p>
+    <h3>音乐创作与鉴赏</h3>
+    <p>搜「音乐」可以看到四本音乐课。两本写歌工作坊可互传草稿。网页示范采用原创合成短例，CD 曲号供自备录音对照。《如何听懂音乐》依据 Bookey 导读整理。</p>
+    <h3>即兴剧场</h3>
+    <p>进入<a href="books/impro/index.html#play/meeting">社交模拟器</a>，从被当众质疑的周会开始。复盘时换一句，看看局势怎样变。也可以先读「地位」，再带着问题试演。</p>
+    <h3>学习记录</h3>
+    <p>每本书在当前浏览器保存进度。更换浏览器、移动网页或清理数据前，请先在书中导出进度，之后可在新位置导入。</p>
+    <h3>在书架查看进度</h3>
+    <p>进度不会随网址同步。用同一浏览器、同一网址打开，书架会显示卡片进度。离线打开时请到各书内查看。</p>
+  </dialog>
+</body>
+</html>

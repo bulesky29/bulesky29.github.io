@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 308">
+  <defs>
+    <pattern width="21" height="21" patternUnits="userSpaceOnUse" id="dots"><circle cx="11" cy="10" r="1.7" fill="#83bcc8" opacity=".65"/></pattern>
+  </defs>
+  <path fill="url(#dots)" d="M0 0h400v308H0z"/>
+  <circle cx="206" cy="184" r="151" fill="#164057" stroke="#92c4c5" stroke-width="1.2"/>
+  <circle cx="206" cy="184" r="131" stroke="#457d92" stroke-width="2" fill="none" stroke-dasharray="2 7"/>
+  <path fill="#357388" d="M206 184 400 46v96Z"/>
+  <path d="M-6 206Q203-27 407 177Q242 405-6 206" fill="#8ac6c4"/>
+  <path d="M46 200Q197 15 365 184Q225 336 46 200" fill="#f5ddb2"/>
+  <circle cx="206" cy="188" r="90" fill="#346d7f"/>
+  <circle cx="206" cy="188" r="62" fill="#10354a"/>
+  <path d="M137 113Q173 111 206 87 239 111 275 113V177Q272 236 206 275 139 237 137 177Z" fill="#f18958"/>
+  <path d="M206 87Q239 111 275 113V177Q272 236 206 275Z" fill="#d35940"/>
+  <path d="M150 124Q179 121 206 103 232 121 262 124V177Q260 229 206 259 153 226 150 177Z" fill="none" stroke="#ffda90" stroke-width="2.5"/>
+  <path d="M190 217 198 178a22 22 0 1 1 16 0l8 39Z" fill="#ffe5a6"/>
+  <g fill="#f1bf78"><circle cx="103" cy="74" r="7"/><circle cx="356" cy="204" r="6"/><circle cx="105" cy="292" r="5"/></g>
+</svg>

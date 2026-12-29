@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 308">
+  <defs>
+    <path id="leaf" d="M0 0Q-7-27 29-54Q31-19 0 0Z"/>
+    <g id="sprig" fill="currentColor">
+      <path d="M2 0Q-35-80-3-159" fill="none" stroke="currentColor" stroke-width="2"/>
+      <use href="#leaf" transform="translate(-10 -30) rotate(22)"/>
+      <use href="#leaf" transform="translate(-15 -58) scale(-1 1) rotate(17)"/>
+      <use href="#leaf" transform="translate(-14 -79) rotate(22) scale(.82)"/>
+      <use href="#leaf" transform="translate(-13 -108) scale(-.8 .8) rotate(-15)"/>
+      <use href="#leaf" transform="translate(-7 -141) scale(.8) rotate(-16)"/>
+    </g>
+  </defs>
+  <circle cx="207" cy="142" r="122" fill="#efb65f"/>
+  <circle cx="207" cy="142" r="133" fill="none" stroke="#cfbc83"/>
+  <path fill="#80aa85" d="M-2 97Q12 1 115 16q72 10 75 81l-1 15q0 9 17 30 6 9-16 12l-1 10-8 5 6 6-5 9q2 21-15 22l-31-4q-7 37 76 107H0Z"/>
+  <path fill="#f7d69b" d="M128 29q56 12 62 68l-1 15q0 9 17 30 6 9-16 12l-1 10-8 5 6 6-5 9q2 21-15 22l-31-4q-7 37 76 107H84Q122 265 97 205 47 80 128 29Z"/>
+  <path fill="#125452" d="M0 32Q58-15 133 30q-6 56-57 100 29 17 21 70l-14 109H0Z"/>
+  <path fill="#0d393a" d="M0 26q64-38 129 4c-37 10-10 65-74 101q52 42 25 177H0Z"/>
+  <path fill="#ce7247" d="M401 51C366-6 259 1 237 71q-5 18-4 45l-19 34q-3 6 15 9l1 11 9 5-7 7 6 8q-3 25 15 25l29-4q2 37-93 98h212Z"/>
+  <path fill="#092f30" d="M400 20Q315-22 248 46q72 43 49 107-22 78 44 118l59 20Z"/>
+  <path d="M147 109q11 11 28 4m68 5q12 4 28-6" fill="none" stroke="#193a39" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M0 235q98-5 153 54l39 20H0Z" fill="#082f32"/>
+  <path d="M400 195q-63 92-188 88l-36 26h224Z" fill="#092f30"/>
+  <use href="#sprig" transform="translate(135 335) rotate(-30) scale(1.12)" color="#79a480"/>
+  <use href="#sprig" transform="translate(268 350) rotate(37) scale(-1.23 1.23)" color="#80aa85"/>
+  <use href="#sprig" transform="translate(40 352) rotate(6) scale(.65)" color="#dbb76a"/>
+  <use href="#sprig" transform="translate(359 387) rotate(5) scale(-.84 .84)" color="#dbb76a"/>
+</svg>
